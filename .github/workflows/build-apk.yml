@@ -13,7 +13,7 @@ jobs:
       - name: Unpack project
         run: |
           mkdir build
-          unzip -q Offbeat-android-project.zip -d build
+          unzip -q Offbeat-android-project_1.zip -d build
       - uses: actions/setup-node@v4
         with:
           node-version: 20
