@@ -28,7 +28,6 @@ jobs:
           npx cap add android
           node scripts/prepare-android.js
           npx cap sync android
-  
       - name: Build APK
         working-directory: build/android
         run: ./gradlew assembleDebug --no-daemon
